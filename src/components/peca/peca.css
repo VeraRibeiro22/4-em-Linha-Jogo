@@ -1,0 +1,28 @@
+.pecaEspecial {
+  border: 2px solid black;
+}
+.pecaVencedora {
+  border: 4px solid white;
+}
+.pecaBranca {
+  background-color: white;
+}
+.pecasEscondidas {
+  position: absolute;
+  top: 0;
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+}
+
+.pecaEscondida {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  opacity: 0;
+  /* outros estilos base como tamanho, borda, etc */
+}
+.pecaEscondida.ativa {
+  opacity: 1;
+  animation: none;
+}

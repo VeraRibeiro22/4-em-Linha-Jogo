@@ -1,0 +1,114 @@
+/**********************************************
+*** © Linguagens Script > DEIS > ISEC > IPC 
+*** Jogo de Memória em React
+*** Estilos para control-panel.component.jsx 
+**********************************************/
+
+#panel-control {
+  border-radius: 10px;
+  font-size: smaller;
+  color: grey;
+  width: 100%;
+  margin: 15px 15px 0px 15px;
+  padding: 12px;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center; /* Centraliza verticalmente */
+}
+
+.nJogadores {
+  display: flex;
+  gap: 20px;
+}
+
+.nJogadores button {
+  width: 140px;
+  background-color: #d2a1e2;
+  box-shadow: 0px 0px 15px rgba(105, 58, 153, 0.8);
+  padding: 15px 15px;
+  border-radius: 8px;
+  border: 1px solid #c085d1;
+  color: aliceblue;
+}
+
+.nJogadores button:hover {
+  background-color: #a73cca;
+}
+
+.titulo {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #404487;
+  font-family: Verdana, "Clear Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+#inputs {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 50%;
+  font-weight: bolder;
+  color: #7a4b9d;
+  font-family: Verdana, "Clear Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+#inputs input {
+  border: 2px solid #c085d1;
+  box-shadow: 0px 0px 15px rgba(105, 58, 153, 0.8);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.jogadores {
+  margin-left: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.introduzaNome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.botaoIniciar {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  background-color: #d2a1e2;
+  box-shadow: 0px 0px 15px rgba(105, 58, 153, 0.8);
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #c085d1;
+  color: aliceblue;
+}
+
+.botaoIniciar:hover {
+  background-color: #a73cca;
+}
+.botaoVoltar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.voltar {
+  width: 80px;
+  margin: 15px;
+  background-color: #d2a1e2;
+  box-shadow: 0px 0px 15px rgba(105, 58, 153, 0.8);
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #c085d1;
+  color: aliceblue;
+}
+
+.voltar:hover {
+  background-color: #a73cca;
+}
